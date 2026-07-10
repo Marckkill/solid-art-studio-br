@@ -1,4 +1,6 @@
-# SolidCalculator
+# Solid Art Studio BR — SolidCalculator
+
+**🔗 App no ar: https://marckkill.github.io/solid-art-studio-br/**
 
 Calculadora avançada de **custos de impressão 3D FDM**. Faça upload de vários `.stl` de uma vez,
 veja cada modelo num visualizador 3D e receba um **orçamento detalhado por peça e do projeto inteiro**:
